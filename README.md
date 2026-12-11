@@ -315,6 +315,7 @@ This project is licensed under the **MIT License**.
 | [3643-flip-square-submatrix-vertically](https://github.com/Jeevan-2275/DSA-LeetCode/tree/master/3643-flip-square-submatrix-vertically) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Jeevan-2275/DSA-LeetCode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Jeevan-2275/DSA-LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/Jeevan-2275/DSA-LeetCode/tree/master/3983-subsequence-after-one-replacement) |
 ## Matrix
 |  |
 | ------- |
@@ -583,6 +584,7 @@ This project is licensed under the **MIT License**.
 | [3838-weighted-word-mapping](https://github.com/Jeevan-2275/DSA-LeetCode/tree/master/3838-weighted-word-mapping) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Jeevan-2275/DSA-LeetCode/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Jeevan-2275/DSA-LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/Jeevan-2275/DSA-LeetCode/tree/master/3983-subsequence-after-one-replacement) |
 ## Greedy
 |  |
 | ------- |

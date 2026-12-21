@@ -198,6 +198,7 @@ This project is licensed under the **MIT License**.
 | [0219-contains-duplicate-ii](https://github.com/Jeevan-2275/DSA-LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0228-summary-ranges](https://github.com/Jeevan-2275/DSA-LeetCode/tree/master/0228-summary-ranges) |
 | [0287-find-the-duplicate-number](https://github.com/Jeevan-2275/DSA-LeetCode/tree/master/0287-find-the-duplicate-number) |
+| [0303-range-sum-query-immutable](https://github.com/Jeevan-2275/DSA-LeetCode/tree/master/0303-range-sum-query-immutable) |
 | [0396-rotate-function](https://github.com/Jeevan-2275/DSA-LeetCode/tree/master/0396-rotate-function) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Jeevan-2275/DSA-LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/Jeevan-2275/DSA-LeetCode/tree/master/0486-predict-the-winner) |
@@ -419,6 +420,7 @@ This project is licensed under the **MIT License**.
 ## Prefix Sum
 |  |
 | ------- |
+| [0303-range-sum-query-immutable](https://github.com/Jeevan-2275/DSA-LeetCode/tree/master/0303-range-sum-query-immutable) |
 | [0525-contiguous-array](https://github.com/Jeevan-2275/DSA-LeetCode/tree/master/0525-contiguous-array) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Jeevan-2275/DSA-LeetCode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Jeevan-2275/DSA-LeetCode/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
@@ -939,4 +941,8 @@ This project is licensed under the **MIT License**.
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Jeevan-2275/DSA-LeetCode/tree/master/1201-ugly-number-iii) |
+## Design
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/Jeevan-2275/DSA-LeetCode/tree/master/0303-range-sum-query-immutable) |
 <!---LeetCode Topics End-->

@@ -799,6 +799,7 @@ This project is licensed under the **MIT License**.
 | [0033-search-in-rotated-sorted-array](https://github.com/Jeevan-2275/DSA-LeetCode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0074-search-a-2d-matrix](https://github.com/Jeevan-2275/DSA-LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Jeevan-2275/DSA-LeetCode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0278-first-bad-version](https://github.com/Jeevan-2275/DSA-LeetCode/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/Jeevan-2275/DSA-LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Jeevan-2275/DSA-LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Jeevan-2275/DSA-LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -972,4 +973,8 @@ This project is licensed under the **MIT License**.
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Jeevan-2275/DSA-LeetCode/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Jeevan-2275/DSA-LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
